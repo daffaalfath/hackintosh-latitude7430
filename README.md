@@ -18,7 +18,7 @@
   i5 1245u  \
   intel xe iris 80eu  \
   16gb ddr4  \
-  intel ax200  \
+  intel ax211  \
   non touchscreen 
 
 

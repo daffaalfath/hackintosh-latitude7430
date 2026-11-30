@@ -7,9 +7,9 @@
   but don't blame me if you had problems on your laptop 
 
 # specs
-  i5 1245u
-  intel xe iris 80eu
-  16gb ddr4
+  i5 1245u. \
+  intel xe iris 80eu. \
+  16gb ddr4. \
 
 # warning!!
   don't blame me if you had problems on your device

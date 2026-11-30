@@ -16,7 +16,7 @@
 
 # questions
   how to download the efi?  \
- _press green button labeled code then press download zip_
+ _click green button labeled code then click download zip_
 
 
   

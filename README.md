@@ -1,3 +1,10 @@
+# NOTE!!:
+  REROOL SERIAL NUMBER FIRST
+  REROOL SERIAL NUMBER FIRST
+  REROOL SERIAL NUMBER FIRST
+  
+
+
 # hackintosh on latitude 7430 - EXPERIMENTAL
 
   So I managed to run Tahoe on latitude 7430  \

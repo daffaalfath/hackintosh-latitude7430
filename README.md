@@ -9,7 +9,7 @@
 
   So I managed to run Tahoe on latitude 7430  \
   works "well" on my laptop  \
-  if you have the same laptop&specs as me  \
+  if you have the same laptop&specs  \
   you can use my efi  
 
 

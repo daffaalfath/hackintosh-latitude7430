@@ -18,7 +18,23 @@
   i5 1245u  \
   intel xe iris 80eu  \
   16gb ddr4  \
+  intel ax200  \
   non touchscreen 
+
+
+
+# What's not working
+  Sleep ( Deep sleep not working ) \
+  Sidecar  \
+  Universal Control  \
+  Instant Hotspot  \
+  Internet Sharing via Wi-Fi  \
+  Apple Watch Auto Unlock  \
+  AirDrop  \
+  Continuity Camera  \
+  AirPlay to Mac  \
+  External Monitor ( Weird contrast )
+  
 
 
 # questions
